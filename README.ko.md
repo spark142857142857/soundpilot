@@ -2,6 +2,7 @@
 
 [![Checks](https://github.com/spark142857142857/soundpilot/actions/workflows/check.yml/badge.svg)](https://github.com/spark142857142857/soundpilot/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml)
 
 [English](README.md) | 한국어
 
@@ -22,7 +23,15 @@
 
 ## 설치
 
-**Google Chrome 120 이상**이 필요합니다. 아직 Chrome 웹 스토어에 게시되지 않았으므로 소스에서 설치합니다. Node.js는 개발할 때만 필요합니다.
+**Google Chrome 120 이상**이 필요합니다.
+
+1. [Chrome 웹 스토어의 SoundPilot 페이지](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml)를 엽니다.
+2. **Chrome에 추가**를 누르고 설치를 확인합니다.
+3. Chrome 확장 프로그램 메뉴에서 SoundPilot을 열거나 툴바에 고정합니다.
+
+### 소스에서 설치
+
+로컬 개발 시에는 저장소의 확장 프로그램을 직접 로드할 수 있습니다. Node.js는 개발용 검사와 스크립트를 실행할 때만 필요합니다.
 
 ```sh
 git clone https://github.com/spark142857142857/soundpilot.git
@@ -36,7 +45,7 @@ git clone https://github.com/spark142857142857/soundpilot.git
 
 이미 열려 있는 웹 탭도 Chrome에서 허용하는 범위 안에서 연결됩니다. 연결되지 않으면 사이트 접근 권한을 확인하고 페이지를 새로고침하세요. 시크릿 모드에서는 Chrome에서 별도로 접근을 허용해야 합니다.
 
-업데이트, 확장 프로그램 새로고침, 제거 전에 **Auto volume**을 꺼서 조절된 볼륨을 복구하세요. 업데이트 후에는 확장 프로그램과 미디어 페이지를 새로고침하세요.
+수동 업데이트, 확장 프로그램 새로고침, 제거 전에 **Auto volume**을 꺼서 조절된 볼륨을 복구하세요. 업데이트 후에는 미디어 페이지를 새로고침하세요. 소스에서 로드한 확장 프로그램은 확장 프로그램도 새로고침해야 합니다.
 
 ## 사용법
 

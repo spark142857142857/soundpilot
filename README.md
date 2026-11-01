@@ -2,6 +2,7 @@
 
 [![Checks](https://github.com/spark142857142857/soundpilot/actions/workflows/check.yml/badge.svg)](https://github.com/spark142857142857/soundpilot/actions/workflows/check.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml)
 
 English | [한국어](README.ko.md)
 
@@ -22,7 +23,15 @@ A Chrome extension that lowers other tabs when you start playing music or video,
 
 ## Installation
 
-Requires **Google Chrome 120+**. The Chrome Web Store listing is not published yet; install from source for now. Node.js is only needed for development.
+Requires **Google Chrome 120+**.
+
+1. Open [SoundPilot on the Chrome Web Store](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml).
+2. Click **Add to Chrome** and confirm the installation.
+3. Open SoundPilot from Chrome's extension menu, or pin it to the toolbar.
+
+### Install from source
+
+For local development, you can load the extension from this repository. Node.js is only needed to run development checks and scripts.
 
 ```sh
 git clone https://github.com/spark142857142857/soundpilot.git
@@ -36,7 +45,7 @@ You can also [download the source ZIP](https://github.com/spark142857142857/soun
 
 Existing web tabs connect where Chrome allows it. If a page does not connect, check site access and refresh it. Incognito access requires a separate choice in Chrome.
 
-Before updating, reloading, or removing SoundPilot, turn **Auto volume** off to restore controlled volumes. After updating, reload the extension and your media pages.
+Before manually updating, reloading, or removing SoundPilot, turn **Auto volume** off to restore controlled volumes. After an update, refresh your media pages. For an unpacked installation, reload the extension as well.
 
 ## Usage
 
