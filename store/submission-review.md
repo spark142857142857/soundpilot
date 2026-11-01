@@ -33,4 +33,6 @@ Browser checks used Chrome 156 on Windows with separate temporary profiles. Test
 
 ## Submission status
 
-Version 0.1.2 was submitted for review on October 29, 2026. Approval is pending. The dashboard displayed an additional-review notice for broad host permissions; the submission proceeded with the prepared permission justification. Keep the submitted ZIP and its SHA-256 file for comparison with any later update. Review feedback will determine any further changes.
+Version 0.1.2 was submitted for review on October 29, 2026 and has been approved and published. Public availability was confirmed on November 1, 2026 at the [SoundPilot Chrome Web Store listing](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml), which identifies version 0.1.2 and links to this repository.
+
+Store item ID: `ffjlpnlmjbimlfbdpifcofcahcfilpml`. The submission displayed an additional-review notice for broad host permissions and proceeded with the prepared permission justification. Keep the submitted ZIP and its SHA-256 file for comparison with any later update. Future releases should update this existing store item.

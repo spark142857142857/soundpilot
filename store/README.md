@@ -1,6 +1,8 @@
 # SoundPilot store submission kit
 
-Version **0.1.2** was submitted for Chrome Web Store review on **October 29, 2026**. Approval is pending. This folder retains the listing material; the submitted extension ZIP is kept separately in `dist/`.
+Version **0.1.2** is approved and publicly available on the [Chrome Web Store](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml). It was submitted for review on **October 29, 2026**, and public availability was confirmed on **November 1, 2026**. This folder retains the listing material; the submitted extension ZIP is kept separately in `dist/`.
+
+Store item ID: `ffjlpnlmjbimlfbdpifcofcahcfilpml`.
 
 ## Files to use
 
@@ -21,7 +23,7 @@ Upload screenshots in the numbered order above. They contain real installed-exte
 
 ## Dashboard reference for future submissions
 
-1. Add a new item and upload `soundpilot-0.1.2.zip`.
+1. Open the existing SoundPilot item (`ffjlpnlmjbimlfbdpifcofcahcfilpml`) and upload the new version's ZIP. Keep the existing listing when publishing updates; do not create another item.
 2. Fill out Store listing using the English description, icon, and screenshots. Promotional tiles are optional but provided.
 3. Fill out Privacy practices using the single purpose, permission explanations, remote-code answer, local-data disclosures, and public privacy-policy URL in the field guide.
 4. Fill out test instructions with the reviewer notes.

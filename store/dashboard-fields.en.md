@@ -1,12 +1,13 @@
 # Chrome Web Store fields
 
-Reference fields for SoundPilot 0.1.2, submitted for Chrome Web Store review on October 29, 2026. Approval is pending. For future submissions, copy only the relevant field value, not this document's headings, and update the values to match the build.
+Reference fields for SoundPilot 0.1.2, submitted for review on October 29, 2026 and confirmed publicly available on the [Chrome Web Store](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml) on November 1, 2026. For future updates to the existing item, copy only the relevant field value, not this document's headings, and update the values to match the build.
 
 ## Store listing
 
 | Field | Value |
 | --- | --- |
 | Name | SoundPilot (from the manifest) |
+| Published listing | https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml |
 | Summary | Keep your newest play in focus. Automatically lower other tabs and restore their volume when you're done. (from the manifest) |
 | Detailed description | Paste the full contents of [listing.en.txt](listing.en.txt) |
 | Language | English |

@@ -4,6 +4,10 @@
 
 People keep music or video playing in one tab while starting media in another. They have to find the earlier player, lower it, and restore it afterwards. SoundPilot automates that sequence inside Chrome.
 
+## Release status
+
+Version **0.1.2** is approved and publicly available on the [Chrome Web Store](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml). It was submitted on October 29, 2026; public availability was confirmed on November 1, 2026. The store item ID is `ffjlpnlmjbimlfbdpifcofcahcfilpml`.
+
 ## MVP behavior
 
 - The latest directly started source takes priority, regardless of content type.
