@@ -134,6 +134,14 @@ chrome.runtime.onConnect.addListener(port => {
     popups.add(port);
     enqueue(() => { try { port.postMessage(snapshot()); } catch {} });
     port.onMessage.addListener(message => enqueue(async () => {
+      if (message.type === 'FOCUS_TAB') {
+        const tab = Number.isInteger(message.tabId) && tabs[message.tabId];
+        if (!settings.enabled || !tab || !isPlaying(tab)) return;
+        tab.order = ++sequence;
+        clearTimeout(recoveryTimer);
+        await reconcile();
+        return;
+      }
       if (message.type === 'SET_PERCENT' && Number.isFinite(message.percent)) settings.percent = cleanSettings({ percent: message.percent }).percent;
       else if (message.type === 'SET_ENABLED' && typeof message.enabled === 'boolean') settings.enabled = message.enabled;
       else return;

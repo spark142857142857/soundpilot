@@ -20,8 +20,16 @@ function render(state) {
   $('focus-domain').textContent = !state.settings.enabled ? 'Your tabs keep their original volume.' : focused?.domain || 'Start playing something. We’ll take it from there.';
   const others = state.tabs.filter(tab => tab.id !== state.owner);
   $('count').textContent = others.length;
-  $('tabs').replaceChildren(...others.map(tab => {
-    const row = $('tab-row').content.firstElementChild.cloneNode(true);
+  const list = $('tabs');
+  const rows = new Map(Array.from(list.children, row => [Number(row.dataset.tabId), row]));
+  const focusedButton = document.activeElement.closest('.focus-tab');
+  for (const [index, tab] of others.entries()) {
+    const row = rows.get(tab.id) || $('tab-row').content.firstElementChild.cloneNode(true);
+    rows.delete(tab.id);
+    row.dataset.tabId = tab.id;
+    const button = row.querySelector('.focus-tab');
+    button.hidden = !state.settings.enabled || !tab.playing;
+    button.setAttribute('aria-label', `Focus ${tab.title}`);
     row.querySelector('.tab-title').textContent = tab.title;
     row.querySelector('.tab-title').title = `${tab.title} — ${tab.domain}`;
     const labels = {
@@ -38,8 +46,10 @@ function render(state) {
     row.querySelector('.tab-help').hidden = !guidance;
     row.querySelector('.tab-help').textContent = guidance || '';
     row.classList.toggle('exception', ['manual', 'conflict', 'unsupported', 'access'].includes(tab.status));
-    return row;
-  }));
+    if (list.children[index] !== row) list.insertBefore(row, list.children[index] || null);
+  }
+  for (const row of rows.values()) row.remove();
+  if (focusedButton && (!focusedButton.isConnected || focusedButton.hidden)) $('focus-title').focus();
   $('empty').hidden = others.length > 0;
   $('empty').textContent = !state.settings.enabled ? 'Turn on Auto volume to manage overlapping audio.' : 'Play audio in another tab to hear the difference.';
 }
@@ -49,6 +59,10 @@ function send(message) {
   catch { $('notice').hidden = false; $('notice').textContent = 'Connection lost. Close and reopen SoundPilot.'; }
 }
 
+$('tabs').addEventListener('click', event => {
+  const button = event.target.closest('.focus-tab');
+  if (button) send({ type: 'FOCUS_TAB', tabId: Number(button.closest('li').dataset.tabId) });
+});
 toggle.addEventListener('change', () => send({ type: 'SET_ENABLED', enabled: toggle.checked }));
 slider.addEventListener('pointerdown', () => { dragging = true; });
 slider.addEventListener('input', () => { const percent = Number(slider.value); showPercent(percent); send({ type: 'SET_PERCENT', percent }); });

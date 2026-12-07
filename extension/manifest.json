@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "SoundPilot",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Keep your newest play in focus. Automatically lower other tabs and restore their volume when you're done.",
   "minimum_chrome_version": "120",
   "homepage_url": "https://github.com/spark142857142857/soundpilot",

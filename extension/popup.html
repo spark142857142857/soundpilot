@@ -15,7 +15,7 @@
   <main>
     <section class="focus" aria-labelledby="focus-label">
       <div class="eyebrow" id="focus-label"><span class="signal" aria-hidden="true"></span>Listening to</div>
-      <h1 id="focus-title">Connecting…</h1>
+      <h1 id="focus-title" tabindex="-1">Connecting…</h1>
       <p id="focus-domain" class="domain"> </p>
     </section>
     <section class="volume" aria-labelledby="volume-label">
@@ -30,6 +30,12 @@
     </section>
     <p id="notice" role="status" hidden></p>
   </main>
-  <template id="tab-row"><li><span class="tab-icon" aria-hidden="true">♫</span><div class="tab-copy"><div class="tab-title"></div><div class="tab-status"></div><div class="tab-help" hidden></div></div></li></template>
+  <template id="tab-row">
+    <li>
+      <span class="tab-icon" aria-hidden="true">♫</span>
+      <div class="tab-copy"><div class="tab-title"></div><div class="tab-status"></div><div class="tab-help" hidden></div></div>
+      <button class="focus-tab" type="button">Focus</button>
+    </li>
+  </template>
 </body>
 </html>

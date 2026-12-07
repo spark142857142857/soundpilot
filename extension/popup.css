@@ -37,7 +37,9 @@ ul { list-style: none; padding: 0; margin: 10px 0 0; max-height: 178px; overflow
 li { display: flex; align-items: center; gap: 11px; padding: 10px 0; }
 li + li { border-top: 1px solid #eef1eb; }
 .tab-icon { display: grid; place-items: center; flex-shrink: 0; width: 30px; height: 32px; color: #4e7b60; background: #eff4ec; border-radius: 7px; font-size: 16px; }
-.tab-copy { min-width: 0; }
+.tab-copy { flex: 1; min-width: 0; }
+.focus-tab { flex: none; padding: 5px 10px; border: 1px solid #c8d9ce; border-radius: 6px; font-size: 12px; }
+.focus-tab:hover { background: #eff4ec; text-decoration: none; }
 .tab-title { font-size: 12px; color: #31473a; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .tab-status { font-size: 10px; color: #7d8c81; margin-top: 4px; }
 .exception .tab-icon { color: #9a723c; background: #f8f1e5; }
