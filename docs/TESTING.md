@@ -1,5 +1,9 @@
 # Validation coverage
 
+The 0.2.0 source build passed the static checks, 7 unit and lifecycle cases, and 23 local Chrome integration cases on Windows with Chrome 158.0.8127.108. The popup tests switch focus in both directions, check the native volumes and active browser tab, and exercise pause recovery and the next direct play. Turning Auto volume off hides the focus actions.
+
+## Published 0.1.2
+
 Version 0.1.2 was checked on October 29, 2026 with Chrome 156.0.8078.48 on Windows.
 
 | Suite | Cases | Coverage |

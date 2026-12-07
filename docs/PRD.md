@@ -8,13 +8,17 @@ People keep music or video playing in one tab while starting media in another. T
 
 Version **0.1.2** is approved and publicly available on the [Chrome Web Store](https://chromewebstore.google.com/detail/soundpilot/ffjlpnlmjbimlfbdpifcofcahcfilpml). It was submitted on October 29, 2026; public availability was confirmed on November 1, 2026. The store item ID is `ffjlpnlmjbimlfbdpifcofcahcfilpml`.
 
+## Popup focus selection (0.2.0, unreleased)
+
+With Auto volume on, each other tab with eligible playing media has a **Focus** button. Selecting one gives it the same priority as a new direct play. Both players keep playing and Chrome stays on the current tab. The next direct play or popup selection can take priority again. If the selected tab stops, the highest-ranked tab still playing takes over.
+
 ## MVP behavior
 
 - The latest directly started source takes priority, regardless of content type.
 - Other playing sources use their original volume multiplied by a global factor: 25% by default, adjustable from 0–100% in 1% steps.
 - Pausing, ending, or closing the focused source restores the most recent source still playing. Paused media stays paused.
 - Three or more sources follow the same order without repeated multiplication.
-- A tab switch or popup interaction alone does not claim priority.
+- Switching browser tabs, opening the popup, and changing the background ratio leave priority alone.
 - Recognized manual volume changes take precedence for the current overlap. A later overlap can use the new value as its baseline.
 - Turning automatic control off restores the volumes it changed.
 - Existing tabs, new pages, frames, and multiple windows participate where permissions and media access allow.

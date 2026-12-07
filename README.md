@@ -55,6 +55,8 @@ Before manually updating, reloading, or removing SoundPilot, turn **Auto volume*
 
 The same sequence works in reverse: start music while a video is playing, and the video becomes the background source. Switching tabs alone does not change priority.
 
+In the **0.2.0 source build**, open **Other tabs** and click **Focus** beside a playing tab to bring its audio forward. You can keep watching the same page. The next tab you directly play takes priority again.
+
 Click the extension icon to adjust **Background volume** from 0–100%, use **Reset to 25%**, or toggle **Auto volume**. Settings are saved locally. Recognized manual volume changes take precedence for the current overlap; SoundPilot also stops repeatedly overriding a player that rejects its adjustments.
 
 ## Documentation
